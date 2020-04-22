@@ -1,8 +1,8 @@
-`yarn add @zareanmasoud/react-native-accessibility-service`
+`$ yarn add @zareanmasoud/react-native-accessibility-service`
 
 or
 
-`npm install @zareanmasoud/react-native-accessibility-service --save`
+`$ npm install @zareanmasoud/react-native-accessibility-service --save`
 
 ***
 
