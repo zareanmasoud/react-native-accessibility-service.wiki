@@ -59,7 +59,7 @@ add this file in res/xml folder:
 ```
 config based your needs
 
-more info: [service config in developers.android.com](https://developer.android.com/guide/topics/ui/accessibility/service#service-config)
+more info: [service config section developers.android.com](https://developer.android.com/guide/topics/ui/accessibility/service#service-config)
 ***
 add this in res/values/strings file:
 ```xml    
