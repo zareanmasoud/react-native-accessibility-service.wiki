@@ -1,3 +1,4 @@
+In your component:
 ```javascript
 import React, {useEffect, useRef} from 'react';
 import {NativeEventEmitter} from 'react-native';
@@ -26,7 +27,7 @@ const App: () => React$Node = () => {
 
 ```
 ***
-add this in your manifest:
+Add this in your manifest:
 ```xml
 <application>
   ...
@@ -45,7 +46,7 @@ add this in your manifest:
 </application>
 ```
 ***
-add this file in res/xml folder:
+Add this file in res/xml folder:
 ```xml
 <accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
   android:description="@string/accessibility_service_description"
@@ -57,11 +58,11 @@ add this file in res/xml folder:
   android:canRetrieveWindowContent="true"
   android:settingsActivity="com.example.android.accessibility.ServiceSettingsActivity" />
 ```
-config based your needs
+Configure based your needs
 
 more info: [service config section in developers.android.com](https://developer.android.com/guide/topics/ui/accessibility/service#service-config)
 ***
-add this in res/values/strings file:
+Add this in res/values/strings file:
 ```xml    
 <resources> 
   ... 
@@ -70,4 +71,4 @@ add this in res/values/strings file:
   ...
 </resources>
 ```
-fill in the brackets with your service's name and description
+Fill in the brackets with your service's name and description
